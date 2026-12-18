@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hallo, ich bin NamtaruDev
 
-<!--
-**NamtaruDev/NamtaruDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich bin Alexander ich interessiere mich für Informatik und entwickle praktische Softwarelösungen – vor allem mit Java und im Bereich KI.
 
-Here are some ideas to get you started:
+## Schwerpunkte & Technologien
+* **Programmiersprachen:** Java
+* **Fokus:** Softwareentwicklung, KI-Anwendungen, Einsatz von KI-Agenten, Automatisierung
+* **Tools:** GitHub, VSC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projekte
+* **TCAS Facharbeit:** Modellierung eines TCAS Systems wie es in Flugzeugen verbaut ist – [Link zum Repository]
+* **Patientenmanager:** Patientendatenmanager für ein fiktives Krankenhaus als anschluss an eine Klausuraufgabe – [Link zum Repository]
+
+## Kontakt
+* Mail: alexander.heinz208@gmail.com
+* linkedIn: https://www.linkedin.com/in/alexander-heinz-807a0b448/
