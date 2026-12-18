@@ -8,8 +8,8 @@ Ich bin Alexander ich interessiere mich für Informatik und entwickle praktische
 * **Tools:** GitHub, VSC
 
 ## Projekte
-* **TCAS Facharbeit:** Modellierung eines TCAS Systems wie es in Flugzeugen verbaut ist – (https://github.com/NamtaruDev/Facharbeit-TCAS)
-* **Patientenmanager:** Patientendatenmanager für ein fiktives Krankenhaus als anschluss an eine Klausuraufgabe – [Link zum Repository]
+* **TCAS Facharbeit:** Modellierung eines TCAS Systems wie es in Flugzeugen verbaut ist – [https://github.com/NamtaruDev/Facharbeit-TCAS]
+* **Patientenmanager:** Patientendatenmanager für ein fiktives Krankenhaus als anschluss an eine Klausuraufgabe – [https://github.com/NamtaruDev/Patientenmanager]
 
 ## Kontakt
 * Mail: alexander.heinz208@gmail.com
